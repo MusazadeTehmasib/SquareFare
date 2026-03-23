@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3 uid="uid://cy2lg5dn2vxja"]
+
+[ext_resource type="Script" uid="uid://bamecwrtui78x" path="res://TitleScreen.gd" id="1_v6p8y"]
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_v6p8y")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Buttons" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="StartButton" type="Button" parent="Buttons"]
+layout_mode = 2
+text = "Start Game"
+
+[node name="OptionsButton" type="Button" parent="Buttons"]
+layout_mode = 2
+text = "Settings"
+
+[node name="QuitButton" type="Button" parent="Buttons"]
+layout_mode = 2
+text = "Quit"

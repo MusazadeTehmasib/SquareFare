@@ -1,0 +1,2 @@
+
+extends "res://cardmanager.gd"

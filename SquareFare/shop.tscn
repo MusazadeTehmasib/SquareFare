@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://mb0rshl0k1mq"]
+
+[ext_resource type="Script" uid="uid://qggqoh6t362e" path="res://shop.gd" id="1_e7rdd"]
+[ext_resource type="Texture2D" uid="uid://cpubv02uqeo7d" path="res://Button.png" id="1_viryw"]
+[ext_resource type="Texture2D" uid="uid://c1vi5yuaw3630" path="res://specia.png" id="3_blqjs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_viryw"]
+size = Vector2(72, 70)
+
+[node name="shop" type="Node2D"]
+script = ExtResource("1_e7rdd")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(34, 25)
+shape = SubResource("RectangleShape2D_viryw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Button" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(90, 50)
+scale = Vector2(10, 10)
+texture = ExtResource("1_viryw")
+
+[node name="Specia" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(460, 50)
+scale = Vector2(10, 10)
+texture = ExtResource("3_blqjs")

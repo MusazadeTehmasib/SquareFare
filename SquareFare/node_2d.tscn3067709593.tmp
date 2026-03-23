@@ -1,0 +1,148 @@
+[gd_scene load_steps=22 format=3 uid="uid://dnifrkpu1xmtv"]
+
+[ext_resource type="Script" uid="uid://bq14js14btihy" path="res://cardmanager.gd" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://d31h4getciplr" path="res://card.tscn" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://b3pnvdgwgwxiw" path="res://cards_sheet.png" id="3_epypp"]
+[ext_resource type="Texture2D" uid="uid://ckt1prrajwux2" path="res://Special_Cards1.png" id="3_x0ka3"]
+[ext_resource type="Script" uid="uid://cmqeox0p0b58" path="res://specialsetmanager.gd" id="4_0hol4"]
+[ext_resource type="Script" uid="uid://x3f7eeh4o5cl" path="res://boxgrid.gd" id="5_q6r6c"]
+[ext_resource type="Script" uid="uid://cflaex1ipo2hy" path="res://map.gd" id="6_kdubu"]
+[ext_resource type="Script" uid="uid://c4etark6b0sa4" path="res://player.gd" id="7_d21ai"]
+[ext_resource type="Script" uid="uid://cmu7r6uh3qw41" path="res://readybutton.gd" id="8_rj586"]
+[ext_resource type="Script" uid="uid://dbq4dl4oh0ran" path="res://ready.gd" id="9_4d7sh"]
+[ext_resource type="Script" uid="uid://d0f8xi4kfmmfc" path="res://bg.gd" id="10_ir8iy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2bti"]
+atlas = ExtResource("3_epypp")
+region = Rect2(16, 0, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ta5nu"]
+atlas = ExtResource("3_epypp")
+region = Rect2(32, 0, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_flf07"]
+atlas = ExtResource("3_epypp")
+region = Rect2(48, 0, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k73cj"]
+atlas = ExtResource("3_epypp")
+region = Rect2(0, 22, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjqkl"]
+atlas = ExtResource("3_epypp")
+region = Rect2(16, 22, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fs4d3"]
+atlas = ExtResource("3_epypp")
+region = Rect2(32, 22, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vxoj"]
+atlas = ExtResource("3_epypp")
+region = Rect2(48, 22, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0h7mo"]
+atlas = ExtResource("3_x0ka3")
+region = Rect2(0, 0, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0ka3"]
+atlas = ExtResource("3_x0ka3")
+region = Rect2(16, 0, 16, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nr8wp"]
+atlas = ExtResource("3_x0ka3")
+region = Rect2(32, 0, 16, 22)
+
+[node name="main" type="Node2D"]
+
+[node name="cardmanager" type="Node2D" parent="."]
+script = ExtResource("1_0e48y")
+
+[node name="card1" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(273456, 633744)
+metadata/value = 1
+
+[node name="card2" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(227880, 528120)
+sprite = SubResource("AtlasTexture_d2bti")
+metadata/value = 2
+
+[node name="card3" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(182304, 422496)
+sprite = SubResource("AtlasTexture_ta5nu")
+metadata/value = 3
+
+[node name="card4" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(136728, 316872)
+sprite = SubResource("AtlasTexture_flf07")
+metadata/value = 4
+
+[node name="card5" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(91152, 211248)
+sprite = SubResource("AtlasTexture_k73cj")
+metadata/value = 5
+
+[node name="card6" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(45576, 105624)
+sprite = SubResource("AtlasTexture_rjqkl")
+
+[node name="card7" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(37980, 88020)
+sprite = SubResource("AtlasTexture_fs4d3")
+
+[node name="card8" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(30384, 70416)
+sprite = SubResource("AtlasTexture_7vxoj")
+
+[node name="cardb1" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(7596, 17604)
+sprite = SubResource("AtlasTexture_0h7mo")
+
+[node name="cardb2" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(5064, 11736)
+sprite = SubResource("AtlasTexture_x0ka3")
+
+[node name="cardb3" parent="cardmanager" instance=ExtResource("1_wtcfe")]
+position = Vector2(2532, 5868)
+sprite = SubResource("AtlasTexture_nr8wp")
+
+[node name="LeftCardSet" type="Node2D" parent="."]
+visible = false
+script = ExtResource("4_0hol4")
+
+[node name="card" parent="LeftCardSet" instance=ExtResource("1_wtcfe")]
+
+[node name="card2" parent="LeftCardSet" instance=ExtResource("1_wtcfe")]
+
+[node name="card3" parent="LeftCardSet" instance=ExtResource("1_wtcfe")]
+
+[node name="card4" parent="LeftCardSet" instance=ExtResource("1_wtcfe")]
+
+[node name="card5" parent="LeftCardSet" instance=ExtResource("1_wtcfe")]
+
+[node name="card6" parent="LeftCardSet" instance=ExtResource("1_wtcfe")]
+
+[node name="BoxGrid" type="Node2D" parent="."]
+texture_filter = 1
+script = ExtResource("5_q6r6c")
+
+[node name="Map" type="Node2D" parent="."]
+script = ExtResource("6_kdubu")
+
+[node name="Player" type="Node2D" parent="."]
+script = ExtResource("7_d21ai")
+
+[node name="readybutton" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_rj586")
+
+[node name="ready" type="Node2D" parent="."]
+visible = false
+script = ExtResource("9_4d7sh")
+
+[node name="bg" type="Node2D" parent="."]
+texture_filter = 1
+script = ExtResource("10_ir8iy")
